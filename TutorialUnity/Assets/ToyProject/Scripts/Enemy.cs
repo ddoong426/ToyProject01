@@ -12,6 +12,7 @@ public class Enemy : MonoBehaviour
     public float enemyMoveSpeed;
     public Rigidbody rigidbody;
 
+
     private Vector3 targetDirection;
 
     // Start is called before the first frame update
@@ -27,4 +28,5 @@ public class Enemy : MonoBehaviour
         targetDirection = (centerPoint.transform.position - transform.position).normalized;
         rigidbody.AddForce(targetDirection * enemyMoveSpeed);
     }
+
 }

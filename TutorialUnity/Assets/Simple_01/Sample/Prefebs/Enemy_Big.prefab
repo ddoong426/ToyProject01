@@ -148,3 +148,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   centerPoint: {fileID: 0}
   enemyMoveSpeed: 0
+  pushPower: 50
