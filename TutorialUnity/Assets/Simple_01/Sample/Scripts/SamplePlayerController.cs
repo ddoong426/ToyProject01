@@ -16,6 +16,7 @@ public class SamplePlayerController : MonoBehaviour
 
     [SerializeField] private float powerUpDuration;
 
+    [SerializeField] private float pushPower = 20f;
     // Start is called before the first frame update
     void Start()
     {
@@ -82,7 +83,7 @@ public class SamplePlayerController : MonoBehaviour
 
         if (col != null)
         {
-            col.CollidWithPlayer(transform, 20);
+            col.CollidWithPlayer(transform, pushPower);
         }
     }
 }

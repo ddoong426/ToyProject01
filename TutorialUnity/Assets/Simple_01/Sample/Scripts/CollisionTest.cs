@@ -6,7 +6,7 @@ public class CollisionTest : MonoBehaviour
 {
     Rigidbody rigid;
 
-    private void Awake()
+    private void Start()
     {
         rigid = GetComponent<Rigidbody>();
     }

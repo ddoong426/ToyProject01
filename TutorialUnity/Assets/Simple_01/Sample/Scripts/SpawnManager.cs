@@ -44,7 +44,7 @@ public class SpawnManager : MonoBehaviour
         {
 
 
-            GameObject enemyObj = Instantiate(Enemy, enemySpawnPosition.position, Quaternion.identity);
+            GameObject enemyObj = Instantiate(Enemy, RandomSpawnPosition(), Quaternion.identity);
             enemyObj.SetActive(true);
         }
     }

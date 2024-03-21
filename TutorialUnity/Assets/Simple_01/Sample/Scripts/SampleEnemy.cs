@@ -20,7 +20,7 @@ public class SampleEnemy : MonoBehaviour, ICollisionable
     private Rigidbody rigidbody;
     private Vector3 targetDirection;
 
-    [SerializeField] private float pushPower;
+    [SerializeField] private float pushPower ;
 
     public GameObject CenterPoint
     {
