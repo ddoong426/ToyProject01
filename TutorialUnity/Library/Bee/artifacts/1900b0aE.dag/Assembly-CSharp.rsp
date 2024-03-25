@@ -358,6 +358,7 @@
 "Assets/Camera/Scripts/TopViewCamera.cs"
 "Assets/EventFunction/Scripts/InitializeFunction.cs"
 "Assets/EventFunction/Scripts/UpdateFuction.cs"
+"Assets/Scripts/Player/PlayerAnimatorManager.cs"
 "Assets/Simple_01/Sample/Scripts/CollisionTest.cs"
 "Assets/Simple_01/Sample/Scripts/SampleEnemy.cs"
 "Assets/Simple_01/Sample/Scripts/SamplePlayerController.cs"

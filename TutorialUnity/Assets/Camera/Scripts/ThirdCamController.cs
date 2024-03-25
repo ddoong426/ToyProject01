@@ -39,6 +39,6 @@ public class ThirdCamController : MonoBehaviour
         transform.rotation = targetRotation;
 
         Vector3 focusPosition = Target.position;
-        transform.position = focusPosition - (targetRotation * new Vector3(0, 1, camDistance));
+        transform.position = focusPosition - (targetRotation * new Vector3(0, -1, camDistance));
     }
 }
