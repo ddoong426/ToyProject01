@@ -353,12 +353,17 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.3.14f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.3.14f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 "Assets/Camera/Scripts/FirstCamController.cs"
-"Assets/Camera/Scripts/PlayerController.cs"
+"Assets/Camera/Scripts/PlayerMovementManager.cs"
 "Assets/Camera/Scripts/ThirdCamController.cs"
 "Assets/Camera/Scripts/TopViewCamera.cs"
 "Assets/EventFunction/Scripts/InitializeFunction.cs"
 "Assets/EventFunction/Scripts/UpdateFuction.cs"
 "Assets/Scripts/Player/PlayerAnimatorManager.cs"
+"Assets/Scripts/Player/PlayerManager.cs"
+"Assets/Scripts/ResetActionFlag.cs"
+"Assets/Scripts/UI/Loading/LoadingUI.cs"
+"Assets/Scripts/UI/SetResolution.cs"
+"Assets/Scripts/UI/TitleManager.cs"
 "Assets/Simple_01/Sample/Scripts/CollisionTest.cs"
 "Assets/Simple_01/Sample/Scripts/SampleEnemy.cs"
 "Assets/Simple_01/Sample/Scripts/SamplePlayerController.cs"
@@ -366,6 +371,7 @@
 "Assets/ToyProject/Scripts/Enemy.cs"
 "Assets/ToyProject/Scripts/PlayerController.cs"
 "Assets/ToyProject/Scripts/RotateCamera.cs"
+"Assets/UI Sample/UI/uGUITools.cs"
 -langversion:9.0
 
 /deterministic
