@@ -41,7 +41,7 @@ public class LoadingUI : MonoBehaviour
         {
             yield return null;
 
-            if(operation.progress <0.9f)
+            if(operation.progress < 0.9f)
             {
                 progressBar.fillAmount = operation.progress;
             }

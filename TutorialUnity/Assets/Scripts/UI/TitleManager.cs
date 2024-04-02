@@ -7,6 +7,9 @@ public class TitleManager : MonoBehaviour
 {
     public void GameStart()
     {
+        // 저장 Application.persistantDataPath 경로에 데이터를 List화 해서, maxCount 지정을 해줘야 합니다.
+
+
         LoadingUI.LoadScene("CameraScene");
     }
 

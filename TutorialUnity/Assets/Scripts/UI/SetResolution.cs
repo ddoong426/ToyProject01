@@ -14,7 +14,8 @@ public class SetResolution : MonoBehaviour
 
     [Header("해상도를 저장할 콜렉션")]
     List<Resolution> resolutions = new List<Resolution>();
-    int currentResolutionNum;
+    int currentResolutionNum;   
+    // resolutionDropDown에서 선택된 Value를 저장하는 변수. 이곳에 저장된 변수로 부터 해상도를 호출한다.
 
     private void Start()
     {
@@ -28,14 +29,46 @@ public class SetResolution : MonoBehaviour
             resolutions.Add(Screen.resolutions[i]);
         }
 
+        resolutionDropdown.options.Clear();
+        int optionNum = 0;
+
         foreach (var resolution in resolutions)
         {
             TMP_Dropdown.OptionData option = new TMP_Dropdown.OptionData();
             option.text = resolution.width + "x" + resolution.height + " " + resolution.refreshRateRatio + "HZ";
 
             resolutionDropdown.options.Add(option);
+
+            if(resolution.width == Screen.width && resolution.height == Screen.height)
+            {
+                resolutionDropdown.value = optionNum;
+            }
+
+            optionNum++;
         }
 
-        int optionNum = 0;
+        resolutionDropdown.RefreshShownValue();
+
+        fullScreenBtn.isOn =
+            Screen.fullScreenMode.Equals(FullScreenMode.FullScreenWindow) ? true : false;
+    }
+
+    public void DropboxOptionChange()
+    {
+        currentResolutionNum = resolutionDropdown.value;
+    }
+
+    public void FullScreenButton()
+    {
+        screenMode = fullScreenBtn.isOn ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
+    }
+
+    public void ChangeResolution()
+    {
+        Screen.SetResolution(
+                            resolutions[currentResolutionNum].width, 
+                            resolutions[currentResolutionNum].height, 
+                            screenMode
+                            );
     }
 }

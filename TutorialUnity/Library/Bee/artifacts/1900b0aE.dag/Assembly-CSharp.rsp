@@ -361,8 +361,16 @@
 "Assets/Scripts/Player/PlayerAnimatorManager.cs"
 "Assets/Scripts/Player/PlayerManager.cs"
 "Assets/Scripts/ResetActionFlag.cs"
+"Assets/Scripts/SaveSystem/DataHandler.cs"
+"Assets/Scripts/SaveSystem/GameData.cs"
+"Assets/Scripts/SaveSystem/ISaveManager.cs"
+"Assets/Scripts/SaveSystem/SaveManager.cs"
+"Assets/Scripts/UI/GamePlayUIManager.cs"
 "Assets/Scripts/UI/Loading/LoadingUI.cs"
+"Assets/Scripts/UI/ResourcesLoadTest.cs"
+"Assets/Scripts/UI/SaveSlot.cs"
 "Assets/Scripts/UI/SetResolution.cs"
+"Assets/Scripts/UI/TimeUI.cs"
 "Assets/Scripts/UI/TitleManager.cs"
 "Assets/Simple_01/Sample/Scripts/CollisionTest.cs"
 "Assets/Simple_01/Sample/Scripts/SampleEnemy.cs"
@@ -371,7 +379,6 @@
 "Assets/ToyProject/Scripts/Enemy.cs"
 "Assets/ToyProject/Scripts/PlayerController.cs"
 "Assets/ToyProject/Scripts/RotateCamera.cs"
-"Assets/UI Sample/UI/uGUITools.cs"
 -langversion:9.0
 
 /deterministic
