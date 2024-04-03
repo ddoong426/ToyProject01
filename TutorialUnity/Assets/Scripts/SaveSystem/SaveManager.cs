@@ -46,6 +46,7 @@ public class SaveManager : MonoBehaviour
     }
 
 
+    // 매개 변수로 scene, Scene호출 방식을 매개 변수로 작성을 해줘야 한다.
     private void OnSceneloaded(Scene scene, LoadSceneMode mode)
     {
         dataHandler = new DataHandler(Application.persistentDataPath, fileName);
@@ -102,7 +103,8 @@ public class SaveManager : MonoBehaviour
 
     private void OnApplicationQuit()
     {
-        SaveGame();
+        if (fileName != "save")
+            SaveGame();
     }
 
     private List<ISaveManager> FindAllSaveManagers()

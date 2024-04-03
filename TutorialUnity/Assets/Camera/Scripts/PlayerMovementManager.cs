@@ -47,6 +47,11 @@ namespace CameraSetting
             playerAnimator = GetComponentInChildren<Animator>();
         }
 
+        private void Start()
+        {
+            cCon.enabled = true;
+        }
+
         void Update()
         {
             HandleMovement();

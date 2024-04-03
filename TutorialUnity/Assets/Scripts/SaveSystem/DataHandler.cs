@@ -45,7 +45,7 @@ public class DataHandler
         string dataPath = Path.Combine(directoryPath, fileName);
         GameData loadData = null;
 
-        if(File.Exists(dataPath)) // 해당 경로에 파일이 없으면 null을 반환.
+        if (File.Exists(dataPath)) // 해당 경로에 파일이 없으면 null을 반환.
         {
             try
             {

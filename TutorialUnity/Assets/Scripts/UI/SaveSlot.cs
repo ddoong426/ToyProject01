@@ -42,8 +42,9 @@ public class SaveSlot : MonoBehaviour
 
     private void LoadSavedSlotData()    // Slot의 데이터 정보를 읽고 출력한다.
     {
-        string mySlotName = SaveManager.Instance.fileName + saveGameSlot.ToString();
-        dataHandler = new DataHandler(Application.persistentDataPath, mySlotName);  // SaveGameSlot 열거형 값에 따라 저장되는 파일 이름이 변경된다.
+        string mySlotName = SaveManager.Instance.fileName + saveGameSlot.ToString() + ".txt";
+        // SaveGameSlot 열거형 값에 따라 저장되는 파일 이름이 변경된다.
+        dataHandler = new DataHandler(Application.persistentDataPath, mySlotName);  
     
         if(dataHandler.CheckFileExists(Application.persistentDataPath, mySlotName))
         {
@@ -58,14 +59,17 @@ public class SaveSlot : MonoBehaviour
         SaveManager.Instance.ChangeSaveFileNameBySelectSlot(saveGameSlot);
 
         // 씬을 로드 하는 기능
-        LoadingUI.LoadScene("CameraSettingScene");
+        LoadingUI.LoadScene("CameraScene");
     }
 
     public void DeleteGameData()
     {
         dataHandler.DataDelete();
 
-        Destroy(gameObject);
+        playername.text = "No Data.";
+        playTime.text = "00 : 00";
+
+        gameObject.SetActive(false);
     }
 
     private void LoadData()
@@ -86,6 +90,8 @@ public class SaveSlot : MonoBehaviour
 
     private void Reset()
     {
+        // playername = GetComponentsInChildren<TMP_Text>()[0];
+        // playTime = GetComponentsInChildren<TMP_Text>()[2];
         playername = transform.Find("Character Name").GetComponent<TMP_Text>();
         playTime = transform.Find("PlayTimeText").GetComponent<TMP_Text>();
     }

@@ -19,6 +19,7 @@ public class SetResolution : MonoBehaviour
 
     private void Start()
     {
+        Debug.Log("»£√‚");
         LoadComponents();
     }
 
@@ -39,7 +40,7 @@ public class SetResolution : MonoBehaviour
 
             resolutionDropdown.options.Add(option);
 
-            if(resolution.width == Screen.width && resolution.height == Screen.height)
+            if (resolution.width == Screen.width && resolution.height == Screen.height)
             {
                 resolutionDropdown.value = optionNum;
             }
@@ -49,8 +50,7 @@ public class SetResolution : MonoBehaviour
 
         resolutionDropdown.RefreshShownValue();
 
-        fullScreenBtn.isOn =
-            Screen.fullScreenMode.Equals(FullScreenMode.FullScreenWindow) ? true : false;
+        fullScreenBtn.isOn = Screen.fullScreenMode.Equals(FullScreenMode.FullScreenWindow) ? true : false;
     }
 
     public void DropboxOptionChange()

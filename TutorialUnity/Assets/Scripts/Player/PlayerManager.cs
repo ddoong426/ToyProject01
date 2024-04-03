@@ -1,6 +1,7 @@
 using CameraSetting;
 using System.Collections;
 using System.Collections.Generic;
+using System.Net;
 using UnityEngine;
 
 public class PlayerManager : MonoBehaviour, ISaveManager
@@ -36,8 +37,9 @@ public class PlayerManager : MonoBehaviour, ISaveManager
 
     public void LoadData(GameData gameData)
     {
+        Debug.Log($"x,y,z : {gameData.x}, {gameData.y}, {gameData.z}");
         Vector3 loadPlayerPos = new Vector3(gameData.x, gameData.y, gameData.z);
-
+        Debug.Log("loadPlayerPos : " + loadPlayerPos);
         transform.position = loadPlayerPos;
     }
 }
